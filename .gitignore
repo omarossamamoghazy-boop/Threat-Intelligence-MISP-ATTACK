@@ -1,0 +1,9 @@
+# MISP runtime data (generated on first boot - do not commit)
+misp/files/
+misp/gnupg/
+misp/logs/
+misp/configs/
+misp/tmp/
+# python
+__pycache__/
+*.pyc

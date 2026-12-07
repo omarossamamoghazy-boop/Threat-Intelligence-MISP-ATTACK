@@ -1,0 +1,4 @@
+services:
+  misp-nginx:
+    ports:
+      - "127.0.0.1:7443:8443"

@@ -1,0 +1,38 @@
+[
+  {
+    "alert_time": "2026-12-07T02:36:40",
+    "severity": "CRITICAL",
+    "ioc_type": "domain",
+    "ioc_value": "update-microsoft-secure.biz",
+    "event_id": 1,
+    "comment": "Zeus C2 domain",
+    "action": "Block at perimeter + hunt in SIEM (see 03_siem_integration.py)"
+  },
+  {
+    "alert_time": "2026-12-07T02:36:40",
+    "severity": "CRITICAL",
+    "ioc_type": "url",
+    "ioc_value": "http://update-microsoft-secure.biz/gate.php",
+    "event_id": 1,
+    "comment": "Zeus C2 gate (bot check-in)",
+    "action": "Block at perimeter + hunt in SIEM (see 03_siem_integration.py)"
+  },
+  {
+    "alert_time": "2026-12-07T02:36:40",
+    "severity": "CRITICAL",
+    "ioc_type": "sha256",
+    "ioc_value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "event_id": 1,
+    "comment": "Zeus dropper hash (lab placeholder)",
+    "action": "Block at perimeter + hunt in SIEM (see 03_siem_integration.py)"
+  },
+  {
+    "alert_time": "2026-12-07T02:36:40",
+    "severity": "CRITICAL",
+    "ioc_type": "domain",
+    "ioc_value": "acme-login-secure.com",
+    "event_id": 2,
+    "comment": "Phishing domain mimicking ACME SSO",
+    "action": "Block at perimeter + hunt in SIEM (see 03_siem_integration.py)"
+  }
+]

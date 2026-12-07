@@ -1,0 +1,16 @@
+ioc,type,event_id,category,comment
+update-microsoft-secure.biz,domain,1,Network activity,Zeus C2 domain
+172.28.0.66,ip-dst,1,Network activity,Zeus C2 IP (lab)
+http://update-microsoft-secure.biz/gate.php,url,1,Network activity,Zeus C2 gate (bot check-in)
+http://update-microsoft-secure.biz/cfg/config.bin,url,1,Network activity,Zeus encrypted config URL
+sdra64.exe,filename,1,Artifacts dropped,Zeus dropped artefact
+lowsec\local.ds,filename,1,Artifacts dropped,Zeus dropped artefact
+lowsec\user.ds,filename,1,Artifacts dropped,Zeus dropped artefact
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,sha256,1,Payload delivery,Zeus dropper hash (lab placeholder)
+HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon\Userinit,regkey|value,1,Persistence mechanism,Winlogon Userinit hijack (T1547.004)
+"userinit.exe,sdra64.exe",regkey|value,1,Persistence mechanism,Winlogon Userinit hijack (T1547.004)
+acme-login-secure.com,domain,2,Payload delivery,Phishing domain mimicking ACME SSO
+https://acme-login-secure.com/sso/verify?id=,url,2,Payload delivery,Credential-harvesting URL
+it-support@acme-login-secure.com,email-src,2,Payload delivery,Spoofed sender
+45.137.21.9,ip-dst,2,Network activity,Phishing kit hosting IP
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb,sha256,2,Payload delivery,Phishing attachment hash (lab placeholder)
