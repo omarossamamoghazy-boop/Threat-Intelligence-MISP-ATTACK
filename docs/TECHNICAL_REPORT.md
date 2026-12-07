@@ -4,7 +4,7 @@
 **Instructor:** Abdelrahman Raslan  
 **Code:** SOC-WE-EV-2026
 
-**Project:** SOC Diploma — Project 2
+**Project:** SOC Diploma — Project 8
 **Environment:** MISP 2.5.53 (Docker)
  **Classification:** Training / threat-intelligence engineering
 
