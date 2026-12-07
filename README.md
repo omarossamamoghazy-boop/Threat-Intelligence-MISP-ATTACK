@@ -1,4 +1,4 @@
-# Project 2 — Threat Intelligence & Response using MISP and MITRE ATT&CK
+# Project 8 — Threat Intelligence & Response using MISP and MITRE ATT&CK
 
 **Student:** Omar Osama Moghazi · **Instructor:** Abdelrahman Raslan · **Code:** SOC-WE-EV-2026
 
